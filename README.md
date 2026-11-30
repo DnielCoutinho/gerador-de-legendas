@@ -10,11 +10,11 @@ Vá em **[Releases](../../releases/latest)** e baixe o arquivo do seu computador
 |---|---|
 | Mac com chip M1, M2, M3 ou M4 | `Gerador-de-Legendas-…-mac-arm64.dmg` |
 | Mac Intel | `Gerador-de-Legendas-…-mac-x64.dmg` |
-| Windows 64 bits | `Gerador-de-Legendas-…-windows.zip` |
+| Windows 64 bits | `Gerador-de-Legendas-…-windows-setup.exe` |
 
 **Mac:** abra o .dmg e arraste o app para Aplicativos. Na primeira abertura, clique com o botão direito no app e escolha **Abrir**.
 
-**Windows:** extraia o .zip e abra `Gerador de Legendas.exe`. Se aparecer o aviso do SmartScreen, clique em **Mais informações → Executar assim mesmo**.
+**Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul do SmartScreen ("O Windows protegeu o computador"), clique em **Mais informações → Executar assim mesmo**. O `.zip` é uma alternativa sem instalação: extraia a pasta inteira e abra `Gerador de Legendas.exe`.
 
 Na primeira abertura, o app baixa o modelo de transcrição (cerca de 500 MB) uma única vez.
 
